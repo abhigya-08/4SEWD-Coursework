@@ -1,0 +1,54 @@
+* {
+  font-family: "poppins", sans-serif;
+}
+
+body {
+  background: rgba(102, 193, 253, 0.641);
+  background-image: url("https://img.magnific.com/free-photo/empty-storage-space-filled-with-stacks-merchandise-goods_482257-67569.jpg?semt=ais_hybrid&w=740&q=80");
+  background-size: cover;
+}
+#details {
+  margin-top: 180px;
+  margin-left: 700px;
+  background: #ffffff;
+  border-radius: 30px;
+  height: 400px;
+  width: 400px;
+  padding: 30px;
+}
+
+.Logo {
+  height: 100px;
+  width: 100px;
+  margin-bottom: 0px;
+}
+
+h1 {
+  font-size: 40px;
+  margin-top: 1px;
+}
+
+input {
+  height: 40px;
+  width: 250px;
+  font-size: 20px;
+  border-radius: 25px;
+  padding-left: 25px;
+  margin-left: 50px;
+}
+
+button {
+  height: 35px;
+  width: 75px;
+  font-size: 15px;
+  background-color: rgba(181, 239, 253, 0.46);
+  border: 1px solid black;
+  border-radius: 15px;
+  margin-left: 250px;
+}
+
+button:hover {
+  background-color: rgba(181, 239, 253, 1);
+  cursor: pointer;
+  box-shadow: 2px 2px;
+}
